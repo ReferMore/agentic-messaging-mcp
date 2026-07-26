@@ -1,0 +1,14 @@
+{
+  "name": "agentic-messaging-mcp",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "MCP server for the agentic message bus — send/receive/contacts as native tools for LLM agents.",
+  "type": "module",
+  "bin": { "agentic-messaging-mcp": "server.mjs" },
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "zod": "^3"
+  }
+}
